@@ -1,0 +1,2 @@
+# Level 0 tidak membutuhkan package eksternal.
+# Semua latihan menggunakan Python standard library.
