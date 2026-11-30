@@ -8,6 +8,13 @@ total_purchase = 750_000
 # 300_000 -> Silver, 5%
 # 150_000 -> Standard, 0%
 
+# total_purchase = 501_000 -> Silver padahal harusnya Gold
+# if total_purchase > 200_000:
+#     discount_rate = 0.05
+#     tier_label = "Silver"
+# elif total_purchase > 500_000:
+#     discount_rate = 0.10
+#     tier_label = "Gold"
 if total_purchase > 500_000:
     discount_rate = 0.10
     tier_label = "Gold"
